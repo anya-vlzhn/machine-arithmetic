@@ -1,0 +1,17 @@
+build/
+.vscode/
+*.exe
+*.out
+
+# Скомпилированные файлы
+float_surprises
+integer_bytes
+ieee_inspector
+rounding
+absorption
+cancellation
+summation
+
+# Python
+venv/
+__pycache__/
