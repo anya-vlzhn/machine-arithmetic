@@ -34,7 +34,7 @@
 3. Запустите нужный эксперимент (например, инспектор чисел):
    ./build/ieee_inspector
 
-    Визуализация:
+ Визуализация:
 Для построения графиков ошибок используется Python. Убедитесь, что у вас установлены библиотеки matplotlib и numpy.
 Запуск скрипта:
-    python3 experiments/plot_errors.py
+   python3 experiments/plot_errors.py
